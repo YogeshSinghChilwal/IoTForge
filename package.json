@@ -1,5 +1,5 @@
 {
-  "name": "IoTForge",
+  "name": "iotforge",
   "private": true,
   "scripts": {
     "build": "turbo run build",
